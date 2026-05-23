@@ -1,0 +1,49 @@
+name: marketplace_kampus
+description: "Aplikasi Marketplace untuk Mahasiswa Kampus"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+
+  # Image & Picker
+  image_picker: ^1.1.0
+  image: ^4.1.7
+
+  # State management
+  provider: ^6.0.5
+
+  # Chat / Real-time
+  firebase_database: ^12.0.4
+
+  # UI tambahan
+  google_fonts: ^6.2.0
+
+  # UUID untuk generate ID unik
+  uuid: ^4.5.1
+
+  # Date formatting untuk chat
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
